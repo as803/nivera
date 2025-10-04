@@ -1,0 +1,338 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Nivera Pure — Refreshingly Pure Water</title>
+  <meta name="description" content="Nivera Pure — premium drinking water. Refresh. Rehydrate. Repeat." />
+  <link rel="stylesheet" href="style.css">
+  <link
+  rel="stylesheet"
+  href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+/>
+
+</head>
+<body>
+  <!-- Header -->
+  <header>
+    <div class="container nav">
+      <div class="brand">
+        <div class="logo">
+          <img src="logo.png" alt="Nivera logo">
+        </div>
+        <div>
+          <div style="font-weight:700">Pure Drinking Water</div>
+          <div style="font-size:12px;color:var(--muted)">Refreshingly Pure</div>
+        </div>
+      </div>
+      <nav>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="products.html">Products</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li>
+            <button class="btn" onclick="document.getElementById('products.html').scrollIntoView({behavior:'smooth'})">
+              Order Now
+            </button>
+          </li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero Slider -->
+  <main class="hero-slider">
+    <!-- Slide 1 -->
+    <section class="slide active" style="background-image: url('1.png')">
+      <div class="overlay"></div>
+      <div class="hero-content">
+        <div class="pill">100% Purity • Naturally Filtered</div>
+        <h1>Pure water. Pure life. <br/>Meet <span style="color:var(--accent)">Nivera</span></h1>
+        <p class="lead">Hydrate smarter with mineral-balanced, micro-filtered drinking water.</p>
+        <div class="cta-row">
+          <button class="btn" onclick="scrollToSection('products')">Shop Products</button>
+          <button class="ghost" onclick="scrollToSection('about')">Learn More</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Slide 2 -->
+    <section class="slide" style="background-image: url('2.png')">
+      <div class="overlay"></div>
+      <div class="hero-content">
+        <div class="pill">Welcome to Munayun Enterprises</div>
+        <h1>Your Trusted Partner in Supplying Pure<br></h1><h3> <span style="color:var(--accent)"><br>Safe & Refreshing Nivera Drinking Water
+    <p></span></h3>
+        <p class="lead">Recyclable bottles that care for you and the planet.</p>
+        <div class="cta-row">
+          <button class="btn" onclick="scrollToSection('services')">Our Services</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Slide 3 -->
+    <section class="slide" style="background-image: url('3.png')">
+      <div class="overlay"></div>
+      <div class="hero-content">
+        <div class="pill">Lab Verified Quality</div>
+        <h1>Water You Can <span style="color:var(--accent)">Trust</span></h1>
+        <p class="lead">Third-party tested to ensure top quality and safety.</p>
+        <div class="cta-row">
+          <button class="btn" onclick="scrollToSection('about')">Why Nivera</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Slide 4 -->
+    <section class="slide" style="background-image: url('dispanser3.png')">
+      <div class="overlay"></div>
+      <div class="hero-content">
+        <div class="pill">Refresh • Rehydrate • Repeat</div>
+        <h1>Stay <span style="color:var(--accent)">Hydrated</span> Everyday</h1>
+        <p class="lead">Crisp, clean, and always refreshing.</p>
+        <div class="cta-row">
+          <button class="btn" onclick="scrollToSection('products')">Explore Now</button>
+        </div>
+      </div>
+    </section>
+    <!-- Navigation Arrows -->
+    <div class="arrows">
+      <span class="prev" onclick="prevSlide()">&#10094;</span>
+      <span class="next" onclick="nextSlide()">&#10095;</span>
+    </div>
+
+    <!-- Dots -->
+    <div class="dots">
+      <span class="dot active" onclick="goToSlide(0)"></span>
+      <span class="dot" onclick="goToSlide(1)"></span>
+      <span class="dot" onclick="goToSlide(2)"></span>
+      <span class="dot" onclick="goToSlide(3)"></span>
+    </div>
+  </main>
+
+<section class="heroo">
+  <div class="heroo-content">
+  
+    <h2>About Us</h2>
+    <hr class="pink-line full-bleed">
+
+    <p>
+     Founded in 2023, Munayun Enterprises was established with a mission to solve the challenge of accessing safe drinking water in our communities. Over time, we have grown into a trusted provider of Nivera Pure Drinking Water – a brand known for purity, excellence, and unmatched quality standards.
+
+At Munayun Enterprises, we are deeply committed to health, safety, and customer satisfaction. Every bottle of Nivera Pure is produced under strict hygiene practices and modern purification technology, ensuring that families, businesses, and institutions enjoy water they can trust.
+
+Beyond delivering clean water, our goal is to make a positive impact on communities by raising awareness of the importance of safe hydration and supporting sustainable practices. We value environmental responsibility by encouraging reusable containers and eco-friendly distribution methods.
+
+With a strong distribution network, timely delivery, and dedication to customer trust, Munayun Enterprises continues to grow as a partner you can rely on for safe, affordable, and refreshing hydration. </p>
+    </p>
+    <p>
+      Munayun Enterprises proudly delivers the finest quality of Nivera Pure Drinking Water, ensuring every family, institution, and business enjoys reliable access to safe and refreshing hydration. With our commitment to health, quality, and trust, we make clean water not just a necessity, but a lifestyle.
+    </p>
+<section class="heroo">
+  <h2>Our Services</h2>
+  <hr class="pink-line">
+  <p>
+    At Munayun Enterprises, we are dedicated to delivering clean, safe, and refreshing Nivera Pure Drinking Water to homes, offices, and institutions across Tanzania. Our services go beyond supplying high-quality bottled water — we provide efficient water delivery, reliable dispenser installations, and personalized support to ensure that every customer has convenient access to hydration. Whether you need regular deliveries for your workplace, event, or community program, our team is committed to maintaining the highest standards of quality, hygiene, and customer satisfaction. With Munayun Enterprises, you can trust that every drop of water meets rigorous safety standards while promoting a healthy and sustainable lifestyle.
+  </p>
+</section>
+
+<section class="services">
+  <div class="services-container">
+    <div class="service-item">
+      <h3>Bottled Water</h3>
+      <img src="3.png" alt="Bottled Water">
+    </div>
+
+    <div class="service-item">
+      <h3>Dispensers</h3>
+      <img src="combined dispensers.png" alt="Dispensers">
+    </div>
+
+    <div class="service-item">
+      <h3>Products</h3>
+      <img src="diispense.png" alt="Products">
+    </div>
+  </div>
+</section>
+
+<section class="our-water-section">
+  <div class="our-water-container">
+    <h2>Our Water</h2>
+    <hr class="pink-line">
+    <p>
+      Nivera Pure Drinking Water represents the pinnacle of quality and purity in hydration. Sourced from carefully selected springs and treated with advanced purification processes, every drop of Nivera Pure is designed to refresh and rejuvenate. Unlike ordinary bottled water, Nivera Pure undergoes rigorous testing at multiple stages to ensure it is free from impurities, bacteria, and harmful substances, guaranteeing that you and your family consume water of the highest safety standards. With a crisp, clean taste and perfect balance of essential minerals, our water not only quenches your thirst but also supports overall health and wellness. Ideal for households, offices, and institutions, Nivera Pure is conveniently packaged in various sizes to suit different needs — from compact bottles for on-the-go refreshment to large containers for offices and events. Every bottle is sealed under strict hygienic conditions to maintain its freshness until it reaches your hands.
+    </p>
+  </div>
+</section>
+
+
+  <!-- Features Section -->
+  <section class="features">
+    <div class="container">
+      <div class="section-header">
+        <h2>The Nivera Commitment to Purity & Service</h2>
+        <p>Trusted quality and unparalleled service, delivered right to your home or office.</p>
+      </div>
+      <div class="features-grid">
+        <div class="feature-card">
+          <div class="feature-icon">😊</div>
+          <h3>Happy Customers</h3>
+          <p>Trusted by thousands of satisfied customers across the region, Nivera has built a reputation for purity, reliability, and unmatched service.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">🚚</div>
+          <h3>50+ Delivery Trucks</h3>
+          <p>With a modern fleet of more than 50 delivery trucks, we guarantee timely delivery six days a week across our service areas.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">🧑‍🤝‍🧑</div>
+          <h3>200+ Dedicated Staff</h3>
+          <p>Our team of over 200 skilled and dedicated professionals ensures smooth and dependable service every step of the way.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">🧴</div>
+          <h3>Various Bottle Sizes</h3>
+          <p>Nivera offers a range of bottle sizes, from 500ml to 20L, to meet diverse customer needs for homes, offices, and institutions.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">📍</div>
+          <h3>Depots & Agents</h3>
+          <p>Through our network of depots and trusted agents, Nivera ensures you're never too far from pure, safe drinking water.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+<section class="purification-section">
+  <div class="container">
+    <h2>Our Water Purification Process</h2>
+    <hr class="accent-line">
+    <div class="purification-content">
+      <div class="purification-text">
+        <p>
+          At Munayun Enterprises, the journey of Nivera Pure Drinking Water begins with careful selection of natural water sources. Each batch undergoes a multi-step purification process including sediment filtration, activated carbon treatment, reverse osmosis, UV sterilization, and mineral balancing. This rigorous method ensures that every drop is free from impurities, harmful bacteria, and chemical contaminants. Our state-of-the-art purification system not only guarantees safety and hygiene but also preserves the natural taste and essential minerals for optimal hydration. Continuous quality checks at every stage confirm that our water meets the highest standards, making Nivera Pure a trusted choice for homes, offices, and institutions. From the source to the bottle, every step is meticulously monitored to maintain purity, consistency, and exceptional quality for our valued customers.
+        </p>
+      </div>
+      <div class="purification-diagram">
+        <img src="purification.png" alt="Water Purification Process Diagram">
+      </div>
+    </div>
+  </div>
+</section>
+
+ <section class="logistics-section">
+        <h2>Nivera Logistics & Delivery Process</h2>
+        <p class="intro-text">
+            At Nivera, we ensure that every drop of pure water reaches you through a well-organized, efficient, and reliable delivery process.
+        </p>
+
+        <div class="flow-container">
+
+            <div class="flow-step">
+                <div class="icon">🛒</div>
+                <h3>1. Customer Order</h3>
+                <p>Orders are placed through phone, app, or Nivera sales agents for quick processing.</p>
+            </div>
+
+            <div class="arrow">→</div>
+
+            <div class="flow-step">
+                <div class="icon">🗺️</div>
+                <h3>2. Route Planning</h3>
+                <p>Sales team confirms orders and plans optimized routes for fast delivery.</p>
+            </div>
+
+            <div class="arrow">→</div>
+
+            <div class="flow-step">
+                <div class="icon">📦</div>
+                <h3>3. Warehouse Staging</h3>
+                <p>Quality-checked bottles are labeled and prepared for dispatch.</p>
+            </div>
+
+            <div class="arrow">→</div>
+
+            <div class="flow-step">
+                <div class="icon">🚛</div>
+                <h3>4. Dispatch & Delivery</h3>
+                <p>Loaded trucks follow the planned routes to deliver on time.</p>
+            </div>
+
+            <div class="arrow">→</div>
+
+            <div class="flow-step">
+                <div class="icon">🏠</div>
+                <h3>5. Customer Delivery</h3>
+                <p>Fresh Nivera water arrives at your doorstep, with empties collected for recycling.</p>
+            </div>
+</div>
+        </div>
+
+        <p class="footer-text">
+            This process ensures that Nivera Pure Drinking Water reaches customers fresh, pure, and on time.
+        </p>
+    </section>
+
+     
+  <section class="gallery-section">
+    <h2>Our Nivera Water Collection</h2>
+    <hr>
+
+    <div class="marquee-container">
+      <div class="marquee-track">
+        <img src="1.png" alt="Water Bottle 1">
+        <img src="2.png" alt="Water Bottle 2">
+        <img src="3.png" alt="Water Bottle 3">
+        <img src="combined dispensers.png" alt="Combined Bottles">
+        <img src="3.png" alt="Water Bottle 3">
+        <img src="2.png" alt="Water Bottle 2">
+        <img src="dispenser2.png" alt="Water Dispenser 2">
+        <img src="dispanser4.png" alt="Water Dispenser 4">
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+  <div class="footer-container">
+    <!-- Quick Links -->
+    <div class="footer-section">
+      <h3>Quick Links</h3>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="products.html">Products</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+
+    <!-- Social Media -->
+   <div class="social-icons">
+  <!-- Facebook -->
+  <a href="https://www.facebook.com/munayunenterprises" target="_blank">
+    <i class="fab fa-facebook-f"></i>
+  </a>
+
+  <!-- Instagram -->
+  <a href="https://www.instagram.com/munayunenterprises" target="_blank">
+    <i class="fab fa-instagram"></i>
+  </a>
+
+  <!-- WhatsApp -->
+  <a href="https://wa.me/255718731337" target="_blank">
+    <i class="fab fa-whatsapp"></i>
+  </a>
+</div>
+
+  </div>
+
+  <div class="footer-bottom">
+    © 2025 Munayun Enterprises. All Rights Reserved
+  </div>
+</footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

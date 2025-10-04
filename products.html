@@ -1,0 +1,64 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nivera Products</title>
+  <link rel="stylesheet" href="products.css">
+</head>
+<body>
+  <header>
+    <h1>Nivera Products</h1>
+  </header>
+
+  <main>
+    <div class="products-grid">
+      <div class="product">
+        <img src="1.png" alt="Nivera 500ml">
+        <div class="pbody">
+          <h3>Nivera 500ml</h3>
+          <p>Convenient single-use bottle with mineral-balanced pure water.</p>
+          <p class="price">TSh 3,200</p>
+          <label>Qty: <input type="number" min="1" value="1" class="qty" data-price="3200"></label>
+          <button class="add-cart" data-name="Nivera 500ml">Add to Cart</button>
+          <button class="buy-now" data-name="Nivera 500ml" data-price="3200">Buy Now</button>
+        </div>
+      </div>
+
+      <div class="product">
+        <img src="2.png" alt="Nivera 1L">
+        <div class="pbody">
+          <h3>Nivera 1L</h3>
+          <p>Shareable bottle, perfect for home or office.</p>
+          <p class="price">TSh 6,000</p>
+          <label>Qty: <input type="number" min="1" value="1" class="qty" data-price="6000"></label>
+          <button class="add-cart" data-name="Nivera 1L">Add to Cart</button>
+          <button class="buy-now" data-name="Nivera 1L" data-price="6000">Buy Now</button>
+        </div>
+      </div>
+
+      <div class="product">
+        <img src="3.png" alt="Dispenser Pack">
+        <div class="pbody">
+          <h3>Dispenser + 5 x 5L</h3>
+          <p>Ideal for offices and events, includes dispenser and 5 bottles.</p>
+          <p class="price">Contact for pricing</p>
+          <label>Qty: <input type="number" min="1" value="1" class="qty" data-price="6500"></label>
+          <button class="add-cart" data-name="Dispenser Pack">Add to Cart</button>
+          <button class="buy-now" data-name="Dispenser Pack" data-price="6500">Buy Now</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="cart">
+      <h2>Your Cart</h2>
+      <ul id="cart-items"></ul>
+      <p>Total: TSh <span id="cart-total">0</span></p>
+      <button id="checkout">Checkout</button>
+    </div>
+  </main>
+
+  <script src="products.js"></script>
+</body>
+</html>
